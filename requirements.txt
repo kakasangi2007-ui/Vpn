@@ -1,9 +1,0 @@
-torch
-torchvision
-numpy<2.0
-Pillow
-phycv
-opencv-contrib-python
-scipy
-timm
-pyinstaller
